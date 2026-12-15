@@ -43,7 +43,8 @@
 ### Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Postgre SQL](https://img.shields.io/badge/postgre SQL-D71F00?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
+
 
 ### Tools & Technologies
 
