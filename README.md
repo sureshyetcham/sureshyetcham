@@ -126,7 +126,7 @@ A smart healthcare platform designed to help patients manage medical records and
   </a>
 </p>
 
-A full-stack e-commerce web application developed using Python Flask and SQLAlchemy following MVC architecture.
+A full-stack e-commerce web application developed using Python Flask and MYSQL following MVC architecture.
 
 **Key Features:**
 
@@ -136,20 +136,17 @@ A full-stack e-commerce web application developed using Python Flask and SQLAlch
 - Order Placement
 - Admin Dashboard
 - Wishlist Management
-- Razorpay Test Payment Integration
+- Payment Integration
 - Responsive UI
-- Database Management with SQLAlchemy ORM
+- Database Management with MYSQL
 
-**Technologies:** Python | Flask | SQLAlchemy | SQLite | HTML | CSS | Bootstrap | JavaScript
+**Technologies:** Python | Flask | MYSQL| HTML | CSS | Bootstrap | JavaScript
 
 ---
 
 ## 🌱 Currently Learning
 
 - Advanced Python Development
-- Django REST Framework
-- React.js
-- PostgreSQL
 - Docker and Deployment
 - AI and Machine Learning Fundamentals
 - Software Development Best Practices
@@ -178,6 +175,7 @@ I'm actively looking for opportunities as a:
 - Django Developer
 - Backend Developer
 - Software Developer
+
 
 My goal is to become a skilled software engineer by building meaningful applications, improving my problem-solving skills, and continuously learning modern technologies.
 
