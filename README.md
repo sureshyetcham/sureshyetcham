@@ -29,16 +29,17 @@ Patient and appointment management platform with an AI symptom checker.
 - Appointment booking, prescriptions, and medical record management
 - ML-based symptom checker integrated into the web app through the API
 
-### 🛒 Flask E-Commerce Store
-[**Live Demo**](https://github.com/sureshyetcham/Python-Flask-Ecommerce) . [**Source Code**](https://github.com/sureshyetcham/Python-Flask-Ecommerce)
+### 🛒 ShopEase – Flask E-Commerce Store
+[**Live Demo**](https://shopease-tce8.onrender.com) · [**Source Code**](https://github.com/sureshyetcham/Python-Flask-Ecommerce)
 
-Full-stack online store following MVC architecture.
+Full-stack online store built with Flask and MySQL, following MVC architecture.
 
-- **Stack:** Flask, MySQL, Bootstrap, Docker, GitHub Actions
-- Cart, wishlist, order placement, and product search
-- Razorpay checkout (demo mode)
-- Admin dashboard for managing products and orders
-- Containerized setup (`docker compose up`) with automated CI tests
+- **Stack:** Flask, MySQL (TiDB Cloud), Bootstrap, Docker, GitHub Actions
+- Product search and sorting, product pages, cart and order tracking
+- Razorpay checkout with a simulated demo-payment mode
+- Admin dashboard to manage products, orders and customers
+- Pytest tests run automatically with GitHub Actions CI
+- Deployed on Render as a Docker container
 
 ---
 
