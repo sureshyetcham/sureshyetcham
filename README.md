@@ -49,7 +49,7 @@ Full-stack online store following MVC architecture.
 ---
 
 ## 🎓 Education
-**Master of Computer Applications (MCA)**, Class of 2027, [College Name]
+**Master of Computer Applications (MCA)**, Class of 2027, [Aditya University]
 
 ## 🌱 Currently
 - Deepening Django, system design basics, and AWS deployment
