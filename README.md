@@ -34,7 +34,7 @@ Patient and appointment management platform with an AI symptom checker.
 
 Full-stack online store following MVC architecture.
 
-- **Stack:** Flask, MySQL, SQLAlchemy, Bootstrap, Docker, GitHub Actions
+- **Stack:** Flask, MySQL, Bootstrap, Docker, GitHub Actions
 - Cart, wishlist, order placement, and product search
 - Razorpay checkout (demo mode)
 - Admin dashboard for managing products and orders
@@ -49,7 +49,7 @@ Full-stack online store following MVC architecture.
 | **Languages** | Python, JavaScript, SQL |
 | **Backend** | Django, Django REST Framework, Flask, REST APIs, JWT/Auth, RBAC |
 | **Frontend** | React, HTML, CSS, Bootstrap |
-| **Databases** | MySQL, PostgreSQL, Django ORM, SQLAlchemy |
+| **Databases** | MySQL, PostgreSQL, Django ORM |
 | **AI/ML** | Scikit-learn |
 | **DevOps & Tools** | Docker, GitHub Actions, Render, Git, Postman, VS Code |
 | **Concepts** | OOP, Data Structures & Algorithms, MVC, Database Design |
