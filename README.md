@@ -20,7 +20,7 @@ I build and deploy complete web applications, from database design and REST APIs
 | Patient | `patient@mediconnect.local` | `Patient@12345` |
 | Doctor | `doctor@mediconnect.local` | `Doctor@12345` |
 
-> The free-tier server sleeps when idle, so the first load can take 30 to 60 seconds. Shared demo accounts hold sample data only, so please don't enter real information.
+> The free-tier server sleeps when idle, so the first load can take 30 to 60 seconds.
 
 Patient and appointment management platform with an AI symptom checker.
 
