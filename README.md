@@ -13,13 +13,21 @@ I build and deploy complete web applications, from database design and REST APIs
 ### 🏥 MediConnect: AI-Powered Healthcare Platform
 [**Live Demo**](https://mediconnect-ysdq.onrender.com) · [**Source Code**](https://github.com/sureshyetcham/Mediconnect)
 
+### Try it
+
+| Role | Email | Password |
+|---|---|---|
+| Patient | `patient@mediconnect.local` | `Patient@12345` |
+| Doctor | `doctor@mediconnect.local` | `Doctor@12345` |
+
+> The free-tier server sleeps when idle, so the first load can take 30 to 60 seconds. Shared demo accounts hold sample data only, so please don't enter real information.
+
 Patient and appointment management platform with an AI symptom checker.
 
 - **Stack:** React, Django REST Framework, PostgreSQL, Scikit-learn, Render
 - Role-based access for patients, doctors, and admins
 - Appointment booking, prescriptions, and medical record management
 - ML-based symptom checker integrated into the web app through the API
-- **Demo login:** `[username]` / `[password]` (the free-tier server may take ~30-60s to wake up)
 
 ### 🛒 Flask E-Commerce Store
 [**Live Demo**](https://github.com/sureshyetcham/Python-Flask-Ecommerce) . [**Source Code**](https://github.com/sureshyetcham/Python-Flask-Ecommerce)
